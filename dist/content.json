@@ -1,0 +1,875 @@
+{
+  "projects": [
+    {
+      "id": "okcnapp",
+      "title": "OKCNAPP: Secure Your Match",
+      "year": 2024,
+      "categories": [
+        "Social campaigns",
+        "Video & motion",
+        "Design"
+      ],
+      "blurb": "Cloud security meets dating-app culture.",
+      "story": "A Valentine’s Day parody that translated cloud security positioning into the language of online dating. I took the concept from idea to publication in approximately three days, producing nearly all of the creative myself. This was a friendly jab at Sysdig's competitors including Wiz Security, Aqua, and Crowdstrike.",
+      "role": "Concept, storyboard, animation, editing and social promotion.",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/okcnapp-hero.webp",
+          "alt": "OKCNAPP Valentine’s Day parody video, with a bright pink phone screen",
+          "embed": "https://drive.google.com/file/d/1um5UCxJByhN8HmxTOEebjW_ZeBggS8ky/preview",
+          "external": "https://drive.google.com/file/d/1um5UCxJByhN8HmxTOEebjW_ZeBggS8ky/view",
+          "hoverSrc": "media/okcnapp-hover.mp4",
+          "poster": "media/okcnapp-hero.webp"
+        }
+      ],
+      "links": [
+        {
+          "label": "Original LinkedIn post",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7163566414493130752/"
+        }
+      ],
+      "background": "#bc4484"
+    },
+    {
+      "id": "cybervillains",
+      "title": "Holiday Cybervillains",
+      "year": 2024,
+      "categories": [
+        "Social campaigns"
+      ],
+      "blurb": "Your favorite holiday villains, reimagined as cyberattacks.",
+      "story": "A seasonal carousel that connected familiar holiday characters with cybersecurity concepts. Each engagement and reshare supported a donation to Toys for Tots.",
+      "role": "Concept, storyboard, copy and promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/villains-1.png",
+          "alt": "Holiday Cybervillains carousel, slide 1"
+        },
+        {
+          "type": "image",
+          "src": "media/villains-2.png",
+          "alt": "Holiday Cybervillains carousel, slide 2"
+        },
+        {
+          "type": "image",
+          "src": "media/villains-3.png",
+          "alt": "Holiday Cybervillains carousel, slide 3"
+        },
+        {
+          "type": "image",
+          "src": "media/villains-5.png",
+          "alt": "Holiday Cybervillains carousel, slide 5"
+        },
+        {
+          "type": "image",
+          "src": "media/villains-6.png",
+          "alt": "Holiday Cybervillains carousel, slide 6"
+        }
+      ],
+      "links": [
+        {
+          "label": "Original LinkedIn post",
+          "url": "https://www.linkedin.com/posts/sysdig_our-favorite-holiday-bad-guys-re-imagined-activity-7274803323013152768-4Mzd"
+        }
+      ],
+      "background": "#141517"
+    },
+    {
+      "id": "hacker",
+      "title": "Hacker Alias Generator",
+      "year": 2024,
+      "categories": [
+        "Social campaigns",
+        "Experiments",
+        "Design"
+      ],
+      "blurb": "An interactive personality-driven cybersecurity campaign.",
+      "story": "For Cybersecurity Awareness Month, we created a playful social campaign that invited people to discover a hacker alias and share their results.",
+      "role": "Concept, landing page UI design, graphic design, webpage copy and promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/hacker-2.png",
+          "alt": "Hacker Alias Generator campaign screenshot"
+        },
+        {
+          "type": "image",
+          "src": "media/hacker-3.png",
+          "alt": "Hacker Alias Generator campaign creative"
+        }
+      ],
+      "links": [],
+      "background": "#bded85"
+    },
+    {
+      "id": "battlecards",
+      "title": "Threat Research Battle Cards",
+      "year": 2024,
+      "categories": [
+        "Social campaigns",
+        "Video & motion"
+      ],
+      "blurb": "Security experts, presented as collectible characters.",
+      "story": "Created to position Sysdig’s Threat Research Team as industry thought leaders and support the 2024 Cloud Security Report. The motion-led concept gave the researchers an approachable, character-driven introduction.",
+      "role": "Concept, animation, editing, copy and promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/battlecards-poster.jpg",
+          "alt": "Sysdig Threat Research Team battle cards animation preview",
+          "animation": "media/battlecards.gif"
+        }
+      ],
+      "links": [
+        {
+          "label": "Original LinkedIn post",
+          "url": "https://www.linkedin.com/posts/sysdig_meet-the-sysdig-threat-research-and-cybersecurity-activity-7161365604237529088-R0co"
+        }
+      ],
+      "background": "#1d2123"
+    },
+    {
+      "id": "valentine",
+      "title": "Cybersecurity Valentine’s Cards",
+      "year": 2025,
+      "categories": [
+        "Social campaigns"
+      ],
+      "blurb": "A community-created Valentine’s Day campaign.",
+      "story": "I organized an internal competition inviting employees to submit and vote on cybersecurity-themed Valentine’s cards. Winning ideas were illustrated and the winners received a Sysdig heart pillow.",
+      "role": "Concept, storyboard, copy and promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/valentine-1.png",
+          "alt": "Employee Valentine’s Day card carousel, slide 1"
+        },
+        {
+          "type": "image",
+          "src": "media/valentine-2.png",
+          "alt": "Employee Valentine’s Day card carousel, slide 2"
+        },
+        {
+          "type": "image",
+          "src": "media/valentine-4.png",
+          "alt": "Employee Valentine’s Day card carousel, slide 4"
+        },
+        {
+          "type": "image",
+          "src": "media/valentine-5.png",
+          "alt": "Employee Valentine’s Day card carousel, slide 5"
+        }
+      ],
+      "links": [
+        {
+          "label": "Original LinkedIn post",
+          "url": "https://www.linkedin.com/posts/sysdig_secure-your-valentine-with-an-exclusive-activity-7296201828839419905-z0OV"
+        }
+      ],
+      "background": "#d26d71"
+    },
+    {
+      "id": "secureword",
+      "title": "12 Days of SecureWord",
+      "year": 2025,
+      "categories": [
+        "Social campaigns",
+        "Video & motion"
+      ],
+      "blurb": "A seasonal, cross-channel creative series.",
+      "story": "A holiday series that brought consistent visual and campaign concepts across social and web touchpoints.",
+      "role": "Cross-channel campaign and design concepts, website UX, promotion strategy and scheduling.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/secureword-1-poster.jpg",
+          "alt": "12 Days of SecureWord campaign animation preview",
+          "animation": "media/secureword-1.gif"
+        },
+        {
+          "type": "image",
+          "src": "media/secureword-2.png",
+          "alt": "SecureWord campaign creative"
+        },
+        {
+          "type": "image",
+          "src": "media/secureword-3-poster.jpg",
+          "alt": "SecureWord animated campaign preview",
+          "animation": "media/secureword-3.gif"
+        },
+        {
+          "type": "image",
+          "src": "media/secureword-4.png",
+          "alt": "SecureWord campaign webpage"
+        },
+        {
+          "type": "image",
+          "src": "media/secureword-5.png",
+          "alt": "SecureWord campaign creative"
+        }
+      ],
+      "links": [],
+      "background": "#162219"
+    },
+    {
+      "id": "threats",
+      "title": "Threat Discoveries",
+      "year": 2024,
+      "categories": [
+        "Social campaigns",
+        "Video & motion",
+        "Design"
+      ],
+      "blurb": "Bringing real cloud threat discoveries to life.",
+      "story": "A social animation highlighting the discoveries of Sysdig’s Threat Research Team and inviting RSA attendees to meet the researchers at the conference.",
+      "role": "Animation, editing and promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/threats-poster.jpg",
+          "alt": "Sysdig threat discoveries animation preview",
+          "animation": "media/threats.gif"
+        }
+      ],
+      "links": [],
+      "background": "#101013"
+    },
+    {
+      "id": "offline",
+      "title": "Sysdig Offline: Meet Luca",
+      "year": 2023,
+      "categories": [
+        "Video & motion"
+      ],
+      "blurb": "A human story about flexible working culture.",
+      "story": "A talent acquisition video showcasing Sysdig’s work-from-home culture through a personal employee story.",
+      "role": "Scripting, direction, editing and social promotion.",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/offline.jpg",
+          "alt": "Sysdig Offline: Meet Luca video preview",
+          "embed": "https://drive.google.com/file/d/1bDk1b04RgyFf2l0eU9YgpOZTi_VBzShf/preview",
+          "external": "https://drive.google.com/file/d/1bDk1b04RgyFf2l0eU9YgpOZTi_VBzShf/view",
+          "hoverSrc": "media/offline-hover.mp4"
+        }
+      ],
+      "links": [],
+      "background": "#201827"
+    },
+    {
+      "id": "blackhat",
+      "title": "Meet Sysdig TRT at BHUSA",
+      "year": 2024,
+      "categories": [
+        "Video & motion",
+        "Social campaigns"
+      ],
+      "blurb": "A video invitation to meet Sysdig’s threat researchers.",
+      "story": "A social video promoting the team’s presence at the Black Hat security conference.",
+      "role": "Storyboard, concept, animation, editing and promotion.",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/blackhat.jpg",
+          "alt": "Sysdig Black Hat threat researcher promo preview",
+          "embed": "https://drive.google.com/file/d/1S1IPqc5RfQ2PuHIopmNEWo4DPbrBLnxF/preview",
+          "external": "https://drive.google.com/file/d/1S1IPqc5RfQ2PuHIopmNEWo4DPbrBLnxF/view",
+          "hoverSrc": "media/blackhat-hover.mp4"
+        }
+      ],
+      "links": [],
+      "background": "#201827"
+    },
+    {
+      "id": "ama",
+      "title": "Sysdig AMA Series for Black Hat USA",
+      "year": 2024,
+      "categories": [
+        "Video & motion",
+        "Social campaigns"
+      ],
+      "blurb": "Four threat research experts on camera.",
+      "story": "A four-part AMA series promoting Sysdig’s Threat Research Team at Black Hat USA 2024, featuring technical questions about cloud threats, LLMjacking, threat discoveries and engineering.",
+      "role": "Concept, animation, editing, scripting and promotion.",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/ama-stefano.jpg",
+          "title": "AMA 1 · Stefano",
+          "alt": "Stefano — How are attacks in the cloud different?",
+          "hoverSrc": "media/ama-stefano-hover.mp4",
+          "videoSrc": "media/ama-stefano.mp4",
+          "playOnClick": true,
+          "embed": "https://drive.google.com/file/d/1CvX_fVypC8MZpR92B6LO38t1KIEyAJ1d/preview",
+          "external": "https://drive.google.com/file/d/1CvX_fVypC8MZpR92B6LO38t1KIEyAJ1d/view"
+        },
+        {
+          "type": "video",
+          "src": "media/ama-michael.jpg",
+          "title": "AMA 2 · Michael",
+          "alt": "Michael — What’s the deal with LLMjacking?",
+          "hoverSrc": "media/ama-michael-hover.mp4",
+          "videoSrc": "media/ama-michael.mp4",
+          "playOnClick": true,
+          "embed": "https://drive.google.com/file/d/1GfvvBlftOx3XiKKZd8lRf0DWUVDUWMRz/preview",
+          "external": "https://drive.google.com/file/d/1GfvvBlftOx3XiKKZd8lRf0DWUVDUWMRz/view"
+        },
+        {
+          "type": "video",
+          "src": "media/ama-alberto.jpg",
+          "title": "AMA 3 · Alberto",
+          "alt": "Alberto — Which of Sysdig TRT’s cloud threat discoveries is the most dangerous?",
+          "hoverSrc": "media/ama-alberto-hover.mp4",
+          "videoSrc": "media/ama-alberto.mp4",
+          "playOnClick": true,
+          "embed": "https://drive.google.com/file/d/1Ou0CGYBntsMDV8Jd7tWlynA7e2TsXmIS/preview",
+          "external": "https://drive.google.com/file/d/1Ou0CGYBntsMDV8Jd7tWlynA7e2TsXmIS/view"
+        },
+        {
+          "type": "video",
+          "src": "media/ama-lorenzo.jpg",
+          "title": "AMA 4 · Lorenzo",
+          "alt": "Lorenzo — How has your engineering background helped build better threat detections?",
+          "hoverSrc": "media/ama-lorenzo-hover.mp4",
+          "videoSrc": "media/ama-lorenzo.mp4",
+          "playOnClick": true,
+          "embed": "https://drive.google.com/file/d/1pqgNV3h3_mIw_vKf0AtKKYX5gfOreHPj/preview",
+          "external": "https://drive.google.com/file/d/1pqgNV3h3_mIw_vKf0AtKKYX5gfOreHPj/view"
+        }
+      ],
+      "links": [],
+      "background": "#201827"
+    },
+    {
+      "id": "advocacy",
+      "title": "Employee Advocacy Tutorial",
+      "year": 2025,
+      "categories": [
+        "Video & motion"
+      ],
+      "blurb": "A practical, self-produced tutorial.",
+      "story": "A tutorial for the launch of a summer employee advocacy challenge, made to help employees use Oktopost.",
+      "role": "Filming, scripting, presenting and editing.",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/advocacy.jpg",
+          "alt": "Oktopost employee advocacy video preview",
+          "embed": "https://drive.google.com/file/d/1V4yc_p5kNvbejv9CxPpup9r7_1HAlZ2B/preview",
+          "external": "https://drive.google.com/file/d/1V4yc_p5kNvbejv9CxPpup9r7_1HAlZ2B/view",
+          "hoverSrc": "media/advocacy-hover.mp4"
+        }
+      ],
+      "links": [],
+      "background": "#201827"
+    },
+    {
+      "id": "tarot",
+      "title": "Custom Tarot Card Deck",
+      "year": 2026,
+      "categories": [
+        "Design",
+        "Experiments"
+      ],
+      "blurb": "A commissioned 78-card illustration and design project.",
+      "story": "A commissioned custom tarot deck, designed as a complete collection of 78 cards. A different creative outlet from my day-to-day technology marketing work.",
+      "role": "I designed the custom deck and luxury card box from scratch, reinterpreting the symbolism, compositions and scenery of the original 1909 Rider–Waite–Smith tarot illustrations through imagery with deep personal meaning to the commissioner.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/tarot-2.png",
+          "alt": "The Empress — commissioned tarot card design",
+          "title": "The Empress",
+          "comparison": {
+            "original": "media/tarot-empress-original.webp",
+            "originalAlt": "The Empress — original 1909 Rider–Waite–Smith design",
+            "customAlt": "The Empress — Hunter’s commissioned design",
+            "aspectRatio": "800 / 1400"
+          }
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-packaging-mockup.webp",
+          "alt": "Purple and gold luxury tarot card box packaging mockup",
+          "title": "Packaging mockup"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-3.png",
+          "alt": "The Emperor — commissioned tarot card design",
+          "title": "The Emperor",
+          "comparison": {
+            "original": "media/tarot-emperor-original.webp",
+            "originalAlt": "The Emperor — original 1909 Rider–Waite–Smith design",
+            "customAlt": "The Emperor — Hunter’s commissioned design",
+            "aspectRatio": "800 / 1400"
+          }
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-fool.webp",
+          "alt": "The Fool — commissioned tarot card design",
+          "title": "The Fool"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-hermit.webp",
+          "alt": "The Hermit — commissioned tarot card design",
+          "title": "The Hermit"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-lovers.webp",
+          "alt": "The Lovers — commissioned tarot card design",
+          "title": "The Lovers"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-chariot.webp",
+          "alt": "The Chariot — commissioned tarot card design",
+          "title": "The Chariot"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-devil.webp",
+          "alt": "The Devil — commissioned tarot card design",
+          "title": "The Devil"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-temperance.webp",
+          "alt": "Temperance — commissioned tarot card design",
+          "title": "Temperance"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-moon.webp",
+          "alt": "The Moon — commissioned tarot card design",
+          "title": "The Moon"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-the-world.webp",
+          "alt": "The World — commissioned tarot card design",
+          "title": "The World"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-two-of-pentacles.webp",
+          "alt": "Two of Pentacles — commissioned tarot card design",
+          "title": "Two of Pentacles"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-four-of-pentacles.webp",
+          "alt": "Four of Pentacles — commissioned tarot card design",
+          "title": "Four of Pentacles"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-page-of-pentacles.webp",
+          "alt": "Page of Pentacles — commissioned tarot card design",
+          "title": "Page of Pentacles"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-five-of-swords.webp",
+          "alt": "Five of Swords — commissioned tarot card design",
+          "title": "Five of Swords"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-eight-of-swords.webp",
+          "alt": "Eight of Swords — commissioned tarot card design",
+          "title": "Eight of Swords"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-queen-of-swords.webp",
+          "alt": "Queen of Swords — commissioned tarot card design",
+          "title": "Queen of Swords"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-queen-of-cups.webp",
+          "alt": "Queen of Cups — commissioned tarot card design",
+          "title": "Queen of Cups"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-two-of-cups.webp",
+          "alt": "Two of Cups — commissioned tarot card design",
+          "title": "Two of Cups"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-ace-of-wands.webp",
+          "alt": "Ace of Wands — commissioned tarot card design",
+          "title": "Ace of Wands"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-two-of-wands.webp",
+          "alt": "Two of Wands — commissioned tarot card design",
+          "title": "Two of Wands"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-page-of-wands.webp",
+          "alt": "Page of Wands — commissioned tarot card design",
+          "title": "Page of Wands"
+        },
+        {
+          "type": "image",
+          "src": "media/tarot-card-back.webp",
+          "title": "Card back design",
+          "alt": "Tarot card back design with gold sacred geometry and a purple galaxy background"
+        }
+      ],
+      "links": [],
+      "background": "#302238",
+      "commissioned": true
+    },
+    {
+      "id": "ebook",
+      "title": "eBook Social Preview",
+      "year": 2025,
+      "categories": [
+        "Design",
+        "Social campaigns"
+      ],
+      "blurb": "Repackaging long-form content for social.",
+      "story": "A set of graphics designed to promote an eBook through social channels.",
+      "role": "Graphic design.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/ebook-1.jpg",
+          "alt": "eBook preview creative 1"
+        },
+        {
+          "type": "image",
+          "src": "media/ebook-2.jpg",
+          "alt": "eBook preview creative 2"
+        },
+        {
+          "type": "image",
+          "src": "media/ebook-3.jpg",
+          "alt": "eBook preview creative 3"
+        }
+      ],
+      "links": [],
+      "background": "#201827"
+    },
+    {
+      "id": "live",
+      "title": "International Women’s Day Live Panel",
+      "year": 2025,
+      "categories": [
+        "Social campaigns",
+        "Video & motion"
+      ],
+      "blurb": "A multi-channel event production.",
+      "story": "A livestream produced for LinkedIn, X and YouTube in recognition of International Women’s Day.",
+      "role": "Concept, graphic design, editing, StreamYard production and social promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/live.png",
+          "alt": "International Women’s Day LinkedIn Live panel creative"
+        }
+      ],
+      "links": [
+        {
+          "label": "Watch the full LinkedIn Live replay",
+          "url": "https://www.linkedin.com/posts/breaking-the-cyber-glass-ceiling-international-ugcPost-7168638753610145792-pDN8/"
+        }
+      ],
+      "background": "#201827"
+    },
+    {
+      "id": "pride",
+      "title": "Pride Month",
+      "year": 2024,
+      "categories": [
+        "Design",
+        "Social campaigns"
+      ],
+      "blurb": "An illustration-led brand moment.",
+      "story": "A social creative celebrating Pride Month.",
+      "role": "Creative concept and graphic design.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/pride.jpg",
+          "alt": "Sysdig Pride Month campaign image"
+        }
+      ],
+      "links": [],
+      "background": "#201827"
+    },
+    {
+      "id": "moodqueue",
+      "title": "MoodQueue",
+      "year": 2026,
+      "categories": [
+        "Experiments",
+        "Video & motion",
+        "Design"
+      ],
+      "blurb": "A cinematic audiovisual experience for YouTube, where music, motion and atmosphere meet.",
+      "story": "MoodQueue is an upcoming YouTube channel built around the idea of finding your frequency: immersive, long-form audiovisual worlds for listening, focusing and unwinding. Each mood combines an original AI-assisted soundtrack with cinematic artwork, seamless animated loops and layered sound design. I am developing the brand, its Phase Lock motion identity and a scalable production workflow for three-hour, 4K listening experiences that feel like being transported somewhere else.",
+      "role": "Creative direction, brand development, AI-assisted music and visuals, motion design, editing, sound design and workflow development.",
+      "status": "coming-soon",
+      "background": "#171129",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/moodqueue-intro.jpg",
+          "videoSrc": "media/moodqueue-intro.mp4",
+          "alt": "MoodQueue phase lock animated introduction",
+          "title": "Phase Lock · Intro",
+          "playOnClick": true,
+          "autoplayPreview": true
+        },
+        {
+          "type": "video",
+          "src": "media/moodqueue-cozy.jpg",
+          "videoSrc": "media/moodqueue-cozy.mp4",
+          "title": "Cozy Lo-fi · Preview",
+          "alt": "Cozy lo-fi audiovisual experience preview",
+          "playOnClick": true,
+          "previewLabel": "Preview",
+          "playWithSound": true
+        },
+        {
+          "type": "image",
+          "src": "media/moodqueue-horizon.webp",
+          "title": "MoodQueue · Horizon",
+          "alt": "MoodQueue brand banner with a neon violet portal over an ocean horizon"
+        }
+      ],
+      "links": [],
+      "toolIds": [
+        "elevenlabs",
+        "codex",
+        "doorless-ai",
+        "after-effects",
+        "suno",
+        "chatgpt",
+        "firefly"
+      ]
+    },
+    {
+      "id": "empires",
+      "title": "Empires Before Midnight",
+      "year": 2026,
+      "categories": [
+        "Experiments",
+        "Design"
+      ],
+      "blurb": "A commissioned birthday gift: an inside-joke-packed original song for a board game group.",
+      "story": "A commissioned birthday gift for my dad and his Twilight Imperium board game group, packed with inside jokes, familiar personalities and a playful celebration of their game nights. I turned the group’s lore into a custom song and Renaissance-inspired cover artwork.",
+      "role": "Concept, personalized lyrics, creative direction, cover art and AI-assisted music production.",
+      "commissioned": true,
+      "background": "#4b2b1c",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/empires.webp",
+          "alt": "Empires Before Midnight Renaissance-style board game group cover artwork"
+        }
+      ],
+      "audio": {
+        "src": "media/empires.mp3",
+        "title": "Empires Before Midnight",
+        "autoplayOnExpand": true
+      },
+      "links": [
+        {
+          "label": "Listen to the full song and read lyrics on Suno",
+          "url": "https://suno.com/s/XUIDqHVFCRwTfx7D"
+        }
+      ],
+      "toolIds": [
+        "suno",
+        "chatgpt"
+      ],
+      "lyrics": "[Intro]\nSeven souls assembled\nWith ambitions of the throne,\nAnd the misplaced confidence\nOf men who should have known.\n\n[Verse 1]\nSean reads out the rulebook\nHis victory in mind,\nDave's accidental cheating\nWas remarkably well timed.\n\nSeth arrived with promises\nOf everlasting peace,\nAnd somehow every treaty\nMade his own kingdom increase.\n\nGreg declared his sovereignty\nWith several drinks in hand,\nAnd every time his fist came down,\nAn earthquake shook the land.\n\n[Chorus]\nWe build empires before midnight,\nWatch them crumble before dawn,\nSwear allegiance to each other\nTill a new deal comes along.\nFrom the stars to fields of battle,\nEvery friendship has its price,\nAnd the fate of civilisation\nRests upon a pair of dice.\n\nOn the edge of the Imperium\nAshley led the galactic hunt,\nPatrick sold peace to either side\nAnd charged them both up front.\n\nLara saves the sharpest insults,\nFor her favourite target, Dave,\nWho commits another war crime\nWith the innocence of a babe.\n\nEli sought galactic glory,\nLauren wished she'd stayed in bed,\nWatching true crime documentaries\nWhere the victims stayed quite dead.\n\n[Verse 3]\nIn the Game of Thrones, we pledged our swords,\nThen stabbed our friends in turn,\nWhile Seth smiled at the chaos,\nAnd watched the kingdoms burn,\n\nOn the battlefields of Scythe,\nWe sent our mighty mechs to war,\nWith a boisterous declaration\nGreg sent pieces to the floor.\n\nThe Beige Game brought Sean to his knees,\nWith rules no mortal could obey,\nWe packed a thousand pieces up,\nAnd found a game Lara would play.\n\n[Chorus]\nWe build empires before midnight,\nWatch them crumble before dawn,\nSwear allegiance to each other\nTill a new deal comes along.\nFrom the stars to fields of battle,\nEvery friendship has its price,\nAnd the fate of civilisation\nRests upon a pair of dice.\n\n[Bridge]\nBut the years will take our kingdoms,\nAnd the victories will fade,\nWe'll forget who won the battles,\nAnd remember who stayed.\n\nFor no emperor in history,\nWith his monuments of stone,\nEver conquered anything worth having\nIf he conquered it alone.\n\n[Chorus]\nWe build empires before midnight,\nLet them crumble before dawn,\nFor the finest thing we've built here\nIs the bond that carries on.\n\nLet the galaxies surrender,\nLet the ancient kingdoms fall,\nFor the friends around this table\nAre the greatest prize of all.\n\n[Outro]\nDavid, put that card back."
+    },
+    {
+      "id": "image-gallery",
+      "title": "Social Image Gallery & GIF Samples",
+      "year": 2025,
+      "categories": [
+        "Social campaigns",
+        "Video & motion"
+      ],
+      "blurb": "Four creative motion-led social gallery posts.",
+      "story": "A collection of image-gallery posts that combine photography, creative copy and moving imagery to highlight the people and moments behind the brand.",
+      "role": "Creative copywriting, photo selection and editing, converting video to GIF format, and social promotion.",
+      "media": [
+        {
+          "type": "image",
+          "src": "media/social-gallery-1-poster.jpg",
+          "animation": "media/social-gallery-1.webp",
+          "alt": "Sysdig animated social image gallery sample 1",
+          "title": "Gallery sample 1",
+          "playOnClick": true
+        },
+        {
+          "type": "image",
+          "src": "media/social-gallery-2-poster.jpg",
+          "animation": "media/social-gallery-2.webp",
+          "alt": "Sysdig animated social image gallery sample 2",
+          "title": "Gallery sample 2",
+          "playOnClick": true
+        },
+        {
+          "type": "image",
+          "src": "media/social-gallery-3-poster.jpg",
+          "animation": "media/social-gallery-3.webp",
+          "alt": "Sysdig animated social image gallery sample 3",
+          "title": "Gallery sample 3",
+          "playOnClick": true
+        },
+        {
+          "type": "image",
+          "src": "media/social-gallery-4-poster.jpg",
+          "animation": "media/social-gallery-4.webp",
+          "alt": "Sysdig animated social image gallery sample 4",
+          "title": "Gallery sample 4",
+          "playOnClick": true
+        }
+      ],
+      "links": [],
+      "background": "#221b2c"
+    }
+  ],
+  "filterSettings": {
+    "All": {
+      "featuredId": "okcnapp",
+      "order": [
+        "okcnapp",
+        "moodqueue",
+        "tarot",
+        "hacker",
+        "empires",
+        "cybervillains",
+        "ama",
+        "image-gallery",
+        "battlecards",
+        "secureword",
+        "valentine",
+        "threats",
+        "offline",
+        "blackhat",
+        "advocacy",
+        "ebook",
+        "live",
+        "pride"
+      ],
+      "theme": "#4b214c"
+    },
+    "Social campaigns": {
+      "featuredId": "blackhat",
+      "order": [
+        "blackhat",
+        "battlecards",
+        "okcnapp",
+        "image-gallery",
+        "cybervillains",
+        "hacker",
+        "ama",
+        "secureword",
+        "valentine",
+        "threats",
+        "ebook",
+        "live",
+        "pride"
+      ],
+      "theme": "#35234e"
+    },
+    "Video & motion": {
+      "featuredId": "ama",
+      "order": [
+        "ama",
+        "moodqueue",
+        "okcnapp",
+        "battlecards",
+        "image-gallery",
+        "secureword",
+        "threats",
+        "blackhat",
+        "offline",
+        "advocacy",
+        "live"
+      ],
+      "theme": "#25234c"
+    },
+    "Design": {
+      "featuredId": "tarot",
+      "order": [
+        "tarot",
+        "threats",
+        "okcnapp",
+        "moodqueue",
+        "hacker",
+        "empires",
+        "ebook",
+        "pride"
+      ],
+      "theme": "#57304b"
+    },
+    "Experiments": {
+      "featuredId": "moodqueue",
+      "order": [
+        "moodqueue",
+        "tarot",
+        "hacker",
+        "empires"
+      ],
+      "theme": "#28204e"
+    }
+  },
+  "toolRegistry": {
+    "elevenlabs": {
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "logo": "media/tools/elevenlabs.svg"
+    },
+    "codex": {
+      "name": "Codex",
+      "url": "https://openai.com/codex/",
+      "logo": "media/tools/codex.svg"
+    },
+    "doorless-ai": {
+      "name": "Doorless Labs",
+      "url": "https://github.com/doorlessai",
+      "logo": "media/tools/doorless-labs.svg"
+    },
+    "after-effects": {
+      "name": "Adobe After Effects",
+      "url": "https://www.adobe.com/products/aftereffects.html",
+      "logo": "media/tools/after-effects.svg"
+    },
+    "suno": {
+      "name": "Suno",
+      "url": "https://suno.com/",
+      "logo": "media/tools/suno.svg"
+    },
+    "chatgpt": {
+      "name": "ChatGPT",
+      "url": "https://chatgpt.com/",
+      "logo": "media/tools/chatgpt.svg"
+    },
+    "firefly": {
+      "name": "Adobe Firefly",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "logo": "media/tools/firefly-white.png"
+    }
+  }
+}
